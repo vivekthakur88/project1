@@ -1,0 +1,37 @@
+{
+  "rows": 10000,
+  "valid": 10000,
+  "duplicates": 0,
+  "rejected": 0,
+  "invalidOrMissing": {
+    "mmsi": 0,
+    "timestamp": 0,
+    "coordinates": 0,
+    "sog": 22,
+    "cog": 1582
+  },
+  "vessels": 6974,
+  "segments": 6974,
+  "gapMinutes": 120,
+  "fromUtc": "2024-01-01T00:00:00+00:00",
+  "toUtc": "2024-01-01T00:03:22+00:00",
+  "columns": [
+    "mmsi",
+    "base_date_time",
+    "longitude",
+    "latitude",
+    "sog",
+    "cog",
+    "heading",
+    "vessel_name",
+    "imo",
+    "call_sign",
+    "vessel_type",
+    "status",
+    "length",
+    "width",
+    "draft",
+    "cargo",
+    "transceiver"
+  ]
+}
